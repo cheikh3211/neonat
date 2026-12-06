@@ -1,6 +1,6 @@
 // Néonat – service worker (fonctionnement hors ligne)
 // Changer le numéro de version à chaque ajout de fichier.
-const CACHE = 'neonat-v4';
+const CACHE = 'neonat-v5';
 const FILES = [
   './', './index.html',
   './percentiles.html', './perfusion.html', './enfant.html', './bili.html',
